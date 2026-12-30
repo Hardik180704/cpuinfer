@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# CMake build directory and generated files
+build/
+compile_commands.json
+.cache/
+
+# Model files (large; download separately)
+models/
+
+# Editor settings
+.vscode/
+
+# macOS files
+.DS_Store
